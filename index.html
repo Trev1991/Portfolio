@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="auto">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Trevon Burtch — Portfolio</title>
+  <meta name="description"
+    content="Personal homepage featuring the Jeopardy/Trivia project built with HTML, CSS, and JavaScript." />
+  <meta name="theme-color" content="#0f172a" />
+  <meta property="og:title" content="Trevon Burtch — Portfolio" />
+  <meta property="og:description"
+    content="Jeopardy/Trivia project with categories, difficulty, scoring, and results." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="hdr" role="banner">
+    <nav class="nav" aria-label="Primary">
+      <a class="brand" href="#" aria-label="Home">
+        <span class="logo">TB</span>
+        <span class="brand-text">Trevon Burtch</span>
+      </a>
+      <div class="grow"></div>
+      <div class="nav-controls">
+        <label class="theme">
+          <span class="sr-only">Theme</span>
+          <select id="theme-select" aria-label="Theme">
+            <option value="auto" selected>Auto</option>
+            <option value="light">Light</option>
+            <option value="dark">Dark</option>
+          </select>
+        </label>
+        <button class="nav-toggle" aria-label="Toggle navigation" aria-controls="menu" aria-expanded="false">☰</button>
+      </div>
+      <ul id="menu" class="menu">
+        <li><a href="#projects">Project</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <section class="hero" aria-labelledby="intro">
+      <div class="hero-inner">
+        <h1 id="intro">Building, learning, shipping.</h1>
+        <p class="tagline">Customer Support Specialist leveling up in full‑stack JavaScript.</p>
+        <div class="cta">
+          <a class="btn primary" href="https://Trev1991.github.io/Jeopardy/" target="_blank" rel="noopener">Play the
+            Jeopardy Game</a>
+          <a class="btn" href="#projects">See details</a>
+        </div>
+      </div>
+
+      <!-- Decorative SVG background -->
+      <div class="decor">
+        <svg viewBox="0 0 600 600" aria-hidden="true">
+          <defs>
+            <linearGradient id="grad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="var(--grad-a)" />
+              <stop offset="100%" stop-color="var(--grad-b)" />
+            </linearGradient>
+          </defs>
+          <g opacity="0.4">
+            <circle cx="120" cy="120" r="120" fill="url(#grad)"></circle>
+            <circle cx="480" cy="100" r="60" fill="url(#grad)"></circle>
+            <circle cx="520" cy="360" r="140" fill="url(#grad)"></circle>
+          </g>
+        </svg>
+      </div>
+    </section>
+  </header>
+
+  <main id="main">
+    <section id="projects" class="section">
+      <div class="container">
+        <h2>Project</h2>
+
+        <article class="proj" aria-labelledby="proj-title">
+          <div class="proj-media">
+            <img src="https://picsum.photos/seed/jeopardy/960/540" alt="Jeopardy/Trivia game screenshot placeholder" />
+          </div>
+          <div class="proj-body">
+            <h3 id="proj-title">Jeopardy / Trivia</h3>
+            <p class="muted">HTML • CSS • JavaScript • Open Trivia DB</p>
+            <p>
+              A browser-based trivia game with category/difficulty selection, loading/error states, scoring, progress
+              HUD, and a results summary.
+              Built without frameworks and deployed on GitHub Pages.
+            </p>
+            <ul class="bullets">
+              <li>Real API integration via <code>fetch</code> + <code>async/await</code></li>
+              <li>Accessible forms, keyboard-friendly choices</li>
+              <li>High score saved with <code>localStorage</code></li>
+            </ul>
+            <div class="links">
+              <a class="btn primary" href="https://Trev1991.github.io/Jeopardy2/" target="_blank" rel="noopener">Play
+                Live</a>
+              <a class="btn" href="https://github.com/Trev1991/Jeopardy2" target="_blank" rel="noopener">View Code</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="section alt">
+      <div class="container">
+        <h2>About</h2>
+        <p>
+          I work in customer/technical support and QA. I’m currently following a self‑paced bootcamp plan to grow
+          full‑stack skills
+          and ship portfolio projects. I like clear docs, clean code, and reliable UX.
+        </p>
+        <ul class="facts">
+          <li><strong>Focus:</strong> React, Node, Express, MongoDB</li>
+          <li><strong>Tools:</strong> GitHub, VS Code, Postman, Jest</li>
+          <li><strong>Time zone:</strong> CST (US)</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2>Contact</h2>
+        <p>Reach me at <a href="mailto:trevonburtch91@outlook.com">trevonburtch91@outlook.com</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ftr" role="contentinfo">
+    <div class="container">
+      <p>© 2025 Trevon Burtch</p>
+    </div>
+  </footer>
+</body>
+
+</html>
